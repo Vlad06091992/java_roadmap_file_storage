@@ -11,6 +11,7 @@ COPY gradle ./gradle
 # Copy the rest of the source code
 COPY src ./src
 
+RUN chmod +x gradlew
 # Build the application (skipping tests for speed)
 RUN ./gradlew bootJar --no-daemon -x test
 
