@@ -1,10 +1,16 @@
 services:
-  app:
+  frontend:
+    build: ../cloud-storage-frontend
+    ports:
+      - "3334:80"
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+  backend:
     build:
       context: .
     container_name: cloud-storage-app
     ports:
-      - "8082:8081"
+      - "7082:8081"
     networks:
       - claude_storage
     env_file:
