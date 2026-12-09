@@ -1,6 +1,6 @@
 services:
   frontend:
-    build: ../cloud-storage-frontend
+    build: ../file_storage_frontend
     ports:
       - "3334:80"
     extra_hosts:
