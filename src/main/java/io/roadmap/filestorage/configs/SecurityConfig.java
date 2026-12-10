@@ -65,7 +65,9 @@ public class SecurityConfig {
     @Bean
     public CorsConfigurationSource corsConfigurationSource() {
         CorsConfiguration config = new CorsConfiguration();
-        config.setAllowedOrigins(List.of("http://localhost:3334"));
+        //TODO сделать гибкие настройки, не хардкод в коментах
+//        config.setAllowedOrigins(List.of("http://localhost:3334"));
+        config.setAllowedOrigins(List.of("https://cloudstorage-roadmap.ru"));
         config.setAllowCredentials(true);
         config.setAllowedMethods(List.of("GET", "POST", "PUT", "DELETE", "OPTIONS", "PATCH"));
         config.setAllowedHeaders(List.of(
